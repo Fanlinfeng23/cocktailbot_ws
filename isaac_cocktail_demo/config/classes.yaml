@@ -1,0 +1,36 @@
+classes:
+  person:
+    aliases: ["人", "顾客", "客人"]
+  bottle:
+    # 总类：用于抓取器选择
+    aliases: ["瓶子", "酒瓶"]
+  glass:
+    aliases: ["玻璃杯", "杯子"]
+
+ingredients:
+  vodka:
+    aliases: ["伏特加"]
+    detect_label: "vodka_bottle"     # YOLO 的细类标签
+  gin:
+    aliases: ["金酒", "琴酒"]
+    detect_label: "gin_bottle"
+  rum_white:
+    aliases: ["白朗姆"]
+    detect_label: "rum_white_bottle"
+  tequila:
+    aliases: ["龙舌兰"]
+    detect_label: "tequila_bottle"
+  triple_sec:
+    aliases: ["君度", "橙味利口酒"]
+    detect_label: "triple_sec_bottle"
+  cola:
+    aliases: ["可乐"]
+    detect_label: "cola_bottle"
+  lemon_juice:
+    aliases: ["柠檬汁"]
+    detect_label: "lemon_juice_bottle"
+
+glasses:
+  highball_glass:
+    aliases: ["高球杯"]
+    detect_label: "glass_highball"

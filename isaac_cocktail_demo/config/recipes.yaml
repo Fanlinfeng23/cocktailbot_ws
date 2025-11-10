@@ -1,0 +1,22 @@
+drinks:
+  long_island_iced_tea:
+    cn_names: ["长岛冰茶", "长岛", "长岛冰"]
+    # 目标配料（与 classes.yaml 中的标签/别名对应）
+    ingredients:
+      - vodka
+      - gin
+      - rum_white
+      - tequila
+      - triple_sec
+      - cola
+      - lemon_juice
+    steps:
+      - { action: "pour", ingredient: "vodka", volume_ml: 15 }
+      - { action: "pour", ingredient: "gin", volume_ml: 15 }
+      - { action: "pour", ingredient: "rum_white", volume_ml: 15 }
+      - { action: "pour", ingredient: "tequila", volume_ml: 15 }
+      - { action: "pour", ingredient: "triple_sec", volume_ml: 15 }
+      - { action: "pour", ingredient: "cola", volume_ml: 60 }
+      - { action: "squeeze", ingredient: "lemon_juice", volume_ml: 10 }
+    glass: "highball_glass"
+    ice: true
